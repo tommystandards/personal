@@ -1,6 +1,8 @@
 ---
 name: implementation
 description: Use when planning, making or reviewing any change, especially replacing or rewriting code, adding a dependency, abstraction or setting, or touching an operation that can fail halfway.
+metadata:
+  always-on: true
 ---
 
 # Implementation
