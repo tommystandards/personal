@@ -9,7 +9,7 @@ The `personal` plugin holds six conventions, each written in full in its own ski
 - `personal:implementation`: keep implementation proportionate, and build a replacement as if the old code doesn't exist. [Skill](plugins/personal/skills/conventions/implementation/SKILL.md)
 - `personal:designs`: short requirements and designs, and the floors in your own projects. [Skill](plugins/personal/skills/conventions/designs/SKILL.md)
 
-Quizzes and debriefs belong to the [learning plugin](https://github.com/tommystandards/learning-standards).
+Quizzes and debriefs belong to the [learning plugin](https://github.com/tommystandards/learning).
 
 ## Layout
 
@@ -17,26 +17,26 @@ This repository follows the [plugin-template](https://github.com/tommystandards/
 
 ## Enable the plugin for a project
 
-Add the tjentic marketplace and install the plugin in the host you use, then start a fresh session.
+Add the tommystandards marketplace and install the plugin in the host you use, then start a fresh session.
 
 **Claude Code.** Local scope enables the plugin in that project for your account.
 
 ```sh
 claude plugin marketplace add tommystandards/marketplace
-claude plugin install personal@tjentic --scope local
+claude plugin install personal@tommystandards --scope local
 ```
 
-**Codex.** Install the package with `codex plugin add personal@tjentic`. That command enables the plugin at user scope. For project-only use, set its entry in your user `~/.codex/config.toml` to the following value.
+**Codex.** Install the package with `codex plugin add personal@tommystandards`. That command enables the plugin at user scope. For project-only use, set its entry in your user `~/.codex/config.toml` to the following value.
 
 ```toml
-[plugins."personal@tjentic"]
+[plugins."personal@tommystandards"]
 enabled = false
 ```
 
 Enable it in the trusted project's `.codex/config.toml`.
 
 ```toml
-[plugins."personal@tjentic"]
+[plugins."personal@tommystandards"]
 enabled = true
 ```
 
