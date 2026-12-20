@@ -1,4 +1,4 @@
-# Working on personal-standards
+# Working on tommystandards/personal
 
 ## Merging
 
