@@ -10,7 +10,7 @@ metadata:
 Owns which steps in your own projects wait for the owner's yes. It relaxes every other rule that has an agent ask for the owner's yes or wait for it: it drops the asking, never what a rule forbids. Where a rule allows a step only with the owner's say and the owner didn't ask for it, leave the step out.
 
 - Only these wait for the owner's yes:
-  - accepting requirements or a design at the full level
+  - accepting requirements, or a design's high-level design, at the full level
   - merging where `merge` in `.tjentic/config.toml`, read at the tip of the target branch, is `people`, its default when unset
 - Everything else the owner asked for, in any words, is approved, including moves, transfers, renames and resets. A brief and a change's level need no separate yes; lower a full level only when the owner asks.
 - A request covers the steps it needs, except one that no backup can undo, such as publishing or sending, or one that deletes or overwrites what other people own or share: take those only when the owner asked for that step itself.
