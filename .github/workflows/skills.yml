@@ -9,4 +9,4 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
-      - uses: tommystandards/plugin-template@7b6544313fbe1cae44a8197eb8bf2f5b943baa5c
+      - uses: tommystandards/plugin-template@d90e219885ac6b215bca9814b42a4965081bd515
