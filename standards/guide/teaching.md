@@ -62,7 +62,7 @@ Run a command that changes state in a scratch profile: point `CLAUDE_CONFIG_DIR`
 Both clients change weekly. A fact about Claude Code or Codex in a lesson must come from their current official documentation, fetched in the session, not from memory or from this guide. When the docs disagree with this guide, teach the docs and say the guide is stale.
 
 - Claude Code: [code.claude.com/docs](https://code.claude.com/docs), whose index is at [llms.txt](https://code.claude.com/docs/llms.txt).
-- Codex: [developers.openai.com/codex](https://developers.openai.com/codex), which now redirects to [learn.chatgpt.com/docs](https://learn.chatgpt.com/docs/llms.txt).
+- Codex: [learn.chatgpt.com/docs](https://learn.chatgpt.com/docs/llms.txt), where developers.openai.com/codex now redirects.
 
 Say which version a fact was checked against. The facts in the concept map were checked on 5 December 2026 against Claude Code 2.1.337 and Codex CLI 0.172.0, using these pages:
 

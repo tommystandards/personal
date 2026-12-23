@@ -4,7 +4,7 @@ subject = "agents"
 teaching = "standards/guide/teaching.md"   # how agents are taught: the learner's own sessions and incidents first
 references = [
   "Claude Code documentation (code.claude.com/docs)",
-  "Codex documentation (developers.openai.com/codex)",
+  "Codex documentation (learn.chatgpt.com/docs)",
   "Claude Agent SDK documentation",
   "Context Rot: How Increasing Input Tokens Impacts LLM Performance (Chroma, 2025)",
   "Lost in the Middle: How Language Models Use Long Contexts (Liu et al., 2023)",
