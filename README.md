@@ -11,9 +11,13 @@ The `personal` plugin holds six conventions, each written in full in its own ski
 
 Quizzes and debriefs belong to the [learning plugin](https://github.com/tommystandards/learning).
 
+## Learn how agents work
+
+The `agents` learning subject is written for one learner, the owner of these projects, and teaches how models and harnesses such as Claude Code and Codex behave. Its [concept map](standards/guide/concepts.toml) and [teaching guide](standards/guide/teaching.md) are read by the learning plugin; start it with `learning start agents tommystandards/personal`.
+
 ## Layout
 
-This repository follows the [plugin-template](https://github.com/tommystandards/plugin-template) layout. The plugin lives at `plugins/personal/`, and each convention is `skills/conventions/<name>/SKILL.md` inside it. Both `.claude-plugin/plugin.json` and `.codex-plugin/plugin.json` list `./skills/conventions/`. The plugin has no hooks. Claude Code and Codex list each skill by its description, and TJentic puts the conventions in front of the model. `metadata.always-on` marks a skill whose text every agent should get. TJentic reads the mark once [tjentic#504](https://github.com/tjentic/tjentic/pull/504) ships; until then Claude's subagents don't get it, and without TJentic a skill loads only when its description matches.
+This repository follows the [plugin-template](https://github.com/tommystandards/plugin-template) layout. The plugin lives at `plugins/personal/`, and each convention is `skills/conventions/<name>/SKILL.md` inside it. Both `.claude-plugin/plugin.json` and `.codex-plugin/plugin.json` list `./skills/conventions/`. The plugin has no hooks. `standards/guide/` holds the `agents` learning subject and is not part of the plugin. Claude Code and Codex list each skill by its description, and TJentic puts the conventions in front of the model. `metadata.always-on` marks a skill whose text every agent should get. TJentic reads the mark once [tjentic#504](https://github.com/tjentic/tjentic/pull/504) ships; until then Claude's subagents don't get it, and without TJentic a skill loads only when its description matches.
 
 ## Enable the plugin for a project
 
