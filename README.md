@@ -1,6 +1,6 @@
 # Personal standards
 
-The `personal` plugin holds six conventions, each written in full in its own skill:
+The `personal` plugin holds seven conventions, each written in full in its own skill:
 
 - `personal:approval`: only a short list of steps waits for your yes; it is marked always-on. [Skill](plugins/personal/skills/conventions/approval/SKILL.md)
 - `personal:replacements`: replace an interface everywhere it is used in the same change, and remove the old one. [Skill](plugins/personal/skills/conventions/replacements/SKILL.md)
@@ -8,6 +8,7 @@ The `personal` plugin holds six conventions, each written in full in its own ski
 - `personal:migrations`: rework development migration baselines. [Skill](plugins/personal/skills/conventions/migrations/SKILL.md)
 - `personal:implementation`: keep implementation proportionate, and build a replacement as if the old code doesn't exist. [Skill](plugins/personal/skills/conventions/implementation/SKILL.md)
 - `personal:designs`: short requirements and designs, and the floors in your own projects. [Skill](plugins/personal/skills/conventions/designs/SKILL.md)
+- `personal:defects`: an agent that notices a defect in these standards has a subagent fix it at once; it is marked always-on. [Skill](plugins/personal/skills/conventions/defects/SKILL.md)
 
 Quizzes and debriefs belong to the [learning plugin](https://github.com/tommystandards/learning).
 
