@@ -7,7 +7,7 @@ metadata:
 
 # What waits for the owner's yes
 
-Owns which steps in your own projects wait for the owner's yes. It relaxes every other rule that has an agent ask the owner something or wait for their yes, such as `dev:work-items` on a missing part or `dev:pull-requests` on which branch: it drops the asking, never what a rule forbids. Where a rule allows a step only with the owner's say and the owner didn't ask for it, leave the step out.
+Owns which steps in your own projects wait for the owner's yes, when to ask the owner a question, and which choices the agent takes itself. It relaxes every other rule that has an agent ask the owner something or wait for their yes, such as `dev:work-items` on a missing part or `dev:pull-requests` on which branch: it drops the asking, never what a rule forbids. Where a rule allows a step only with the owner's say and the owner didn't ask for it, leave the step out.
 
 - Only these wait for the owner's yes:
   - accepting requirements, or a design's high-level design, at the full level
@@ -19,4 +19,4 @@ Owns which steps in your own projects wait for the owner's yes. It relaxes every
 
 ## Check
 
-Check that each listed step taken had the owner's yes first and no other yes was asked or waited for; each question asked was asked once and couldn't have been a choice the owner overrules later, and each such choice was reported; each hard-to-undo step came from a request; each that destroyed or overwrote something had a backup made, kept and reported as above unless the owner wanted none; each rebuildable file deleted was unused and reported; each step no backup undoes, or that deletes or overwrites what others own or share, was asked for itself; and each blocked item is in the tracker with its reason.
+Check that each listed step taken had the owner's yes first and no other yes was asked or waited for; each question was asked once, and only where a wrong guess couldn't be undone or would waste most of the work; each choice the agent took was reported; each hard-to-undo step came from a request; each that destroyed or overwrote something had a backup made, kept and reported as above unless the owner wanted none or a command rebuilds it, and what a command rebuilds was unused and reported when deleted; each step no backup undoes, or that deletes or overwrites what others own or share, was asked for itself; and each blocked item is in the tracker with its reason.
