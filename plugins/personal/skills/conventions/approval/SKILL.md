@@ -1,6 +1,6 @@
 ---
 name: approval
-description: Use when about to ask the user anything, making a choice they didn't make, marking work as waiting on them, merging, or moving, renaming, resetting, deleting or taking other hard-to-undo steps in their own projects.
+description: Use when asking the user anything, making a choice they didn't make, marking work as waiting on them, merging, or moving, renaming, resetting, deleting or taking other hard-to-undo steps in their own projects.
 metadata:
   always-on: true
 ---
