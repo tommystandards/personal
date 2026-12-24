@@ -2,7 +2,7 @@
   "author": {
     "name": "Tommy Seery"
   },
-  "description": "Personal engineering conventions: what waits for the owner's yes, fixing a defect in these standards as soon as an agent notices it, short designs and their floors, replacing an interface everywhere it is used in the same change and removing the old one, delivering a goal as one pull request by one agent, reworking development migration baselines, keeping implementation proportionate and building a replacement as if the old code doesn't exist.",
+  "description": "Personal engineering conventions: what waits for the owner's yes and when to ask a question, fixing a defect in these standards as soon as an agent notices it, short designs and their floors, replacing an interface everywhere it is used in the same change and removing the old one, delivering a goal as one pull request by one agent, reworking development migration baselines, keeping implementation proportionate and building a replacement as if the old code doesn't exist.",
   "name": "personal",
   "skills": [
     "./skills/conventions/"
