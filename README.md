@@ -5,7 +5,7 @@ The `personal` plugin holds seven conventions, each written in full in its own s
 - `personal:approval`: only a short list of steps waits for your yes, and the agent asks a question only when a wrong guess would be costly; it is marked always-on. [Skill](plugins/personal/skills/conventions/approval/SKILL.md)
 - `personal:replacements`: replace an interface everywhere it is used in the same change, and remove the old one. [Skill](plugins/personal/skills/conventions/replacements/SKILL.md)
 - `personal:delivery`: one pull request by one agent from the default branch, what your own projects skip and what they keep. [Skill](plugins/personal/skills/conventions/delivery/SKILL.md)
-- `personal:migrations`: keep records in use through added migrations, and rewrite a development baseline only where there are none. [Skill](plugins/personal/skills/conventions/migrations/SKILL.md)
+- `personal:migrations`: keep records in use through added migrations, and rewrite a baseline only where there are none. [Skill](plugins/personal/skills/conventions/migrations/SKILL.md)
 - `personal:implementation`: keep implementation proportionate, and build a replacement as if the old code doesn't exist. [Skill](plugins/personal/skills/conventions/implementation/SKILL.md)
 - `personal:designs`: short requirements and designs, and the floors in your own projects. [Skill](plugins/personal/skills/conventions/designs/SKILL.md)
 - `personal:defects`: an agent that notices a defect in these standards has a subagent fix it at once; it is marked always-on. [Skill](plugins/personal/skills/conventions/defects/SKILL.md)
