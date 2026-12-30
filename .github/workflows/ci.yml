@@ -14,4 +14,4 @@ jobs:
         with:
           persist-credentials: false
       - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
-      - run: uv tool run --isolated --python 3.12 --from "git+https://github.com/tommystandards/learning.git@e4d2daba2b79dbe3e5c5d024fc42276021ede24f#subdirectory=packages/learning" learning check standards/guide/concepts.toml
+      - run: uv tool run --isolated --python 3.12 --from "git+https://github.com/tommystandards/learning.git@4b8403919a29e76044a3f72b0a22b34d3edade0c#subdirectory=packages/learning" learning check standards/guide/concepts.toml
