@@ -2,7 +2,7 @@
 name: migrations
 description: Use when changing a database's schema in the user's own projects, or adding, generating, editing, squashing, rewriting, resetting or reviewing its migration files, history or baseline.
 metadata:
-  covers-files: ["**/migrations/**"]
+  covers-files: ["**/migrations/**", "**/Migrations/**"]
 ---
 
 # Migrations
