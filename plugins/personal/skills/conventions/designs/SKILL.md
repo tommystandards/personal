@@ -1,6 +1,8 @@
 ---
 name: designs
 description: Use when choosing a change's design level, or writing or reviewing its requirements or design, in the user's own projects.
+metadata:
+  covers-files: ["designs/**/*.md"]
 ---
 
 # Designs in your own projects
