@@ -3,6 +3,9 @@ name: delivery
 description: Use when planning, splitting, building, reviewing or merging a change in the user's own projects, handling its review rounds, or deciding whether a safeguard meant for live users applies there.
 metadata:
   covers-commands: ["gh pr create", "gh pr ready", "gh pr merge", "tj review"]
+  covers-moments: [plan]
+  loads-on: {write: src/export.rs}
+  not-on: {run: git status}
 ---
 
 # Delivery in your own projects

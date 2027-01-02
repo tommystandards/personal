@@ -2,7 +2,9 @@
 name: migrations
 description: Use when changing a database's schema in the user's own projects, or adding, generating, editing, squashing, rewriting, resetting or reviewing its migration files, history or baseline.
 metadata:
-  covers-files: ["**/migrations/**", "**/Migrations/**"]
+  covers-files: ["**/migrations/**/*.sql", "**/migrations/**/*.rs", "**/migrations/**/*.py", "**/migrations/**/*.cs", "**/migrations/**/*.ts", "**/migrations/**/*.js", "**/migrations/**/*.go", "**/migrations/**/*.rb", "**/migrations/**/*.java", "**/migrations/**/*.kt", "**/migrations/**/*.php", "**/migrations/**/*.exs", "**/migrations/**/*.toml", "**/migrations/**/*.json", "**/migrations/**/*.yaml", "**/migrations/**/*.yml", "**/migrations/**/*.xml", "**/Migrations/**/*.sql", "**/Migrations/**/*.rs", "**/Migrations/**/*.py", "**/Migrations/**/*.cs", "**/Migrations/**/*.ts", "**/Migrations/**/*.js", "**/Migrations/**/*.go", "**/Migrations/**/*.rb", "**/Migrations/**/*.java", "**/Migrations/**/*.kt", "**/Migrations/**/*.php", "**/Migrations/**/*.exs", "**/Migrations/**/*.toml", "**/Migrations/**/*.json", "**/Migrations/**/*.yaml", "**/Migrations/**/*.yml", "**/Migrations/**/*.xml"]
+  loads-on: {write: migrations/0001/up.sql}
+  not-on: {write: docs/migrations/README.md}
 ---
 
 # Migrations
