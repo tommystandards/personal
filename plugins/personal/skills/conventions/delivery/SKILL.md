@@ -4,7 +4,7 @@ description: Use when planning, splitting, building, reviewing or merging a chan
 metadata:
   covers-commands: ["gh pr create", "gh pr ready", "gh pr merge", "tj review"]
   covers-moments: [plan]
-  loads-on: {write: src/export.rs}
+  loads-on: {run: gh pr merge 12}
   not-on: {run: git status}
 ---
 
