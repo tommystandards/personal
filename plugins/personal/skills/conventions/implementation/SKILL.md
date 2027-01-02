@@ -3,6 +3,8 @@ name: implementation
 description: Use when planning, making or reviewing any change, especially replacing or rewriting code, adding a dependency, abstraction or setting, or touching an operation that can fail halfway.
 metadata:
   covers-files: ["**/*.rs", "**/*.py", "**/*.ts", "**/*.tsx", "**/*.js", "**/*.cs", "**/*.cpp", "**/*.h", "**/*.sh", "**/*.sql", "**/*.jsx", "**/*.mjs", "**/*.c", "**/*.cc", "**/*.hpp", "**/*.ps1"]
+  loads-on: {write: src/export.rs}
+  not-on: {write: README.md}
 ---
 
 # Implementation

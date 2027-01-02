@@ -1,6 +1,10 @@
 ---
 name: replacements
 description: Use when planning, making or reviewing the replacement or renaming of an interface people, code or tools already use, such as a command, its output, a file format, API or name, or a rewrite, such as a port to another language.
+metadata:
+  covers-moments: [plan]
+  loads-on: {write: src/cli.rs}
+  not-on: {run: cargo test}
 ---
 
 # Replacements
